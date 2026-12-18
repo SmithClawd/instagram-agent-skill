@@ -12,13 +12,15 @@ description: >-
 
 # ig-viral
 
+> **AOS state:** `<tenant-state>` is `The_Baxter/Agents/the-scarlet-witch/workspace/instagram/<tenant_id>/`. Resolve `<tenant_id>` from Wanda's tenant registry before reading or writing. See `../../AOS-STATE.md`.
+
 The research skill. Everything else in this pack writes; this one goes and
 looks. Run it monthly, not daily. Formulas last a season.
 
 One tool lives in this folder and it runs:
 
 ```bash
-python3 swipe.py captured.tsv --out ~/.claude/instagram/swipe.md
+python3 swipe.py captured.tsv --out <tenant-state>/swipe.md
 ```
 
 ## The one idea that makes this worth doing
@@ -112,7 +114,7 @@ account	followers	median	views	hook
 ```
 
 ```bash
-python3 swipe.py captured.tsv --out ~/.claude/instagram/swipe.md
+python3 swipe.py captured.tsv --out <tenant-state>/swipe.md
 ```
 
 It computes the outlier multiple, names the hook formula using the same 26
@@ -171,7 +173,7 @@ YOUR VERSION
   ...
 ```
 
-Write the swipe file to `~/.claude/instagram/swipe.md`. `/ig-reel` and
+Write the swipe file to `<tenant-state>/swipe.md`. `/ig-reel` and
 `/ig-plan` both read it, which is the point: after this runs once, the rest of
 the pack is working from the user's own evidence instead of from defaults.
 

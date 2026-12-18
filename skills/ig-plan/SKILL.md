@@ -9,12 +9,14 @@ description: >-
 
 # ig-plan
 
+> **AOS state:** `<tenant-state>` is `The_Baxter/Agents/the-scarlet-witch/workspace/instagram/<tenant_id>/`. Resolve `<tenant_id>` from Wanda's tenant registry before reading or writing. See `../../AOS-STATE.md`.
+
 The control room. Everything else in this pack executes; this decides what gets
 executed. Run it once a week, on the same day.
 
 ## Input
 
-If `~/.claude/instagram/voice.md`, `swipe.md` and `log.md` exist, read them.
+If `<tenant-state>/voice.md`, `swipe.md` and `log.md` exist, read them.
 The swipe file is the user's own evidence from `/ig-viral` about which formulas
 are landing in their niche right now, and it outranks anything in this file.
 The log stops the plan repeating a theme from the last fortnight.
@@ -95,6 +97,6 @@ ENGAGE  (5 reach / 3 peers / 2 buyers)
 Say "write Tuesday" and I will draft it.
 ```
 
-Write the plan to `~/.claude/instagram/plan.md` so the other skills can read
+Write the plan to `<tenant-state>/plan.md` so the other skills can read
 it. Nothing is scheduled or posted anywhere. This is a plan and the user runs
 it.

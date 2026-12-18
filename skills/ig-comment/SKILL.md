@@ -9,6 +9,8 @@ description: >-
 
 # ig-comment
 
+> **AOS state:** `<tenant-state>` is `The_Baxter/Agents/the-scarlet-witch/workspace/instagram/<tenant_id>/`. Resolve `<tenant_id>` from Wanda's tenant registry before reading or writing. See `../../AOS-STATE.md`.
+
 Commenting is the highest-leverage twenty minutes on Instagram and the easiest
 to do badly. A comment near the top of a reel with 40,000 views is seen by more
 people than most accounts' own posts, and it is the one place where a stranger
@@ -82,7 +84,7 @@ Post the first. It concedes something and it has a number in it.
 
 For an engagement round, ask for the 5 to 10 posts as pasted text in one
 message, return one comment each in a single block, and keep a running note in
-`~/.claude/instagram/log.md` of who has been commented on this week.
+`<tenant-state>/log.md` of who has been commented on this week.
 Commenting on the same three accounts every day is visible and it looks like
 exactly what it is.
 

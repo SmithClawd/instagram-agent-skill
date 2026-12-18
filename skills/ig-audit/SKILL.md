@@ -10,6 +10,8 @@ description: >-
 
 # ig-audit
 
+> **AOS state:** `<tenant-state>` is `The_Baxter/Agents/the-scarlet-witch/workspace/instagram/<tenant_id>/`. Resolve `<tenant_id>` from Wanda's tenant registry before reading or writing. See `../../AOS-STATE.md`.
+
 The only honest source of what works for an account is that account. Every
 rule in every Instagram guide, including the ones in this pack, is a prior.
 The user's own last 30 posts are the evidence.
@@ -24,7 +26,7 @@ Ask for whichever the user has:
   screenshot is worth more than the rest combined.
 - Or just the posts and their view counts, which is enough for a first pass.
 
-Also read `~/.claude/instagram/log.md` if it exists, since it records which
+Also read `<tenant-state>/log.md` if it exists, since it records which
 hook formula each post used.
 
 ## What to actually measure

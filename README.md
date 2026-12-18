@@ -1,5 +1,11 @@
 # The Instagram agent skill
 
+> **AOS overlay.** This fork keeps upstream `main` untouched and carries AOS
+> changes on the `aos` branch. State is per tenant, not per machine:
+> `<tenant-state>` is `The_Baxter/Agents/the-scarlet-witch/workspace/instagram/<tenant_id>/`.
+> Resolve `<tenant_id>` from the tenant registry before reading or writing.
+> See `AOS-STATE.md`.
+
 Thirteen Claude skills that run an Instagram account. Free, MIT, no signup, no
 API key, nothing to connect.
 
@@ -47,7 +53,7 @@ of a chat and it runs as a mode. You lose the five Python tools, which is most
 of the point of `/ig-reel` and `/ig-human`, but the rest works.
 
 Then spend ten minutes on `templates/voice.md`. Copy it to
-`~/.claude/instagram/voice.md` and fill it in, or send Claude three of your own
+`<tenant-state>/voice.md` and fill it in, or send Claude three of your own
 reels and say "write my voice.md from these". Every skill reads that file. It
 matters more here than on other platforms, because you have to say the words
 out loud.
@@ -199,7 +205,7 @@ After `humanize.py`, with the flagged structures still unrewritten:
 ### The swipe file
 
 ```bash
-python3 swipe.py captured.tsv --out ~/.claude/instagram/swipe.md
+python3 swipe.py captured.tsv --out <tenant-state>/swipe.md
 ```
 
 Raw views are not evidence. A 2,000,000-follower account doing 400,000 views
